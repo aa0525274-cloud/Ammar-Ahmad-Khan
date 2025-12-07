@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Voya.ai",
+  "description": "An ultra-modern, AI-powered tourism assistant providing personalized itineraries and real-time travel intelligence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
